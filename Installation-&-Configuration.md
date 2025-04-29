@@ -1,3 +1,7 @@
+## Available installations
+- [Docker](https://hub.docker.com/r/pcjones/mediathekarr)
+- Unraid: search for `mediathekarr`
+
 ## Automatic Installation using wizard
 1. Configure [docker-compose.yml](https://github.com/PCJones/MediathekArr/blob/main/docker-compose.yml)
 2. Depending on your docker network setup, open the MediathekArr Webinterface on `https://localhost:5007`, `https://mediathekarr:5007` or `https://YOUR_HOST_IP:5007`
