@@ -4,7 +4,7 @@
 
 ## Automatic Installation using wizard
 1. Configure [docker-compose.yml](https://github.com/PCJones/MediathekArr/blob/main/docker-compose.yml) or your unraid container settings.
-2. Depending on your docker network setup, open the MediathekArr Webinterface on `https://localhost:5007`, `https://mediathekarr:5007` or `https://YOUR_HOST_IP:5007`
+2. Depending on your docker network setup, open the MediathekArr Webinterface on `http://localhost:5007`, `http://mediathekarr:5007` or `http://YOUR_HOST_IP:5007`
 3. Click on `Open Config` and configure incomplete/complete path if needed (can also be done using environment variables in docker-compose.yml). Save after.
 4. Click on `Open Setup & Migration Wizard` and follow the instructions.
 5. You are done! If there were any errors in the wizard please [report it](https://github.com/PCJones/MediathekArr/issues) and try a manual installation instead.
