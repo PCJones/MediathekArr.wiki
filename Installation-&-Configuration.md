@@ -3,7 +3,7 @@
 - Unraid: search for `mediathekarr`
 
 ## Automatic Installation using wizard
-1. Configure [docker-compose.yml](https://github.com/PCJones/MediathekArr/blob/main/docker-compose.yml)
+1. Configure [docker-compose.yml](https://github.com/PCJones/MediathekArr/blob/main/docker-compose.yml) or your unraid container settings.
 2. Depending on your docker network setup, open the MediathekArr Webinterface on `https://localhost:5007`, `https://mediathekarr:5007` or `https://YOUR_HOST_IP:5007`
 3. Click on `Open Config` and configure incomplete/complete path if needed (can also be done using environment variables in docker-compose.yml). Save after.
 4. Click on `Open Setup & Migration Wizard` and follow the instructions.
@@ -11,7 +11,7 @@
 
 ## Manual Installation
 
-1. Configure [docker-compose.yml](https://github.com/PCJones/MediathekArr/blob/main/docker-compose.yml)
+1. Configure [docker-compose.yml](https://github.com/PCJones/MediathekArr/blob/main/docker-compose.yml) or your unraid container settings.
 2. In Sonarr/Radarr go to Settings>Download Clients
 3. Enable Advanced Settings at the top
 4. Create a new `SABnzbd` download client (example screenshot at bottom)
